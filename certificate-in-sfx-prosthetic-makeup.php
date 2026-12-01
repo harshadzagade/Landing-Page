@@ -129,7 +129,7 @@
           <div class="hero-badge-row">
             <span class="badge-partner" style="font-size: 1.05rem !important;">
               <i class="fa-solid fa-graduation-cap"></i>
-              MET Institute of Mass Media × ABC Academy of Beauty
+              MET Institute of Mass Media × ABC Academy of Beauty with Creativity
             </span>
 
             <span class="badge-status-pulse" style="font-size: 1.05rem !important;">

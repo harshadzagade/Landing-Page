@@ -798,7 +798,7 @@
               <td>Sculpting + moulding + prosthetics + application</td>
             </tr>
             <tr>
-              <td>Industry- oriented</td>
+              <td>Industry-oriented</td>
               <td>Industry-orientated learning</td>
             </tr>
             <tr>
