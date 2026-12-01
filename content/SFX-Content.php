@@ -384,7 +384,7 @@
         Academic Excellence Meets Professional Beauty Education
       </h3>
       <p class="section-subtitle">
-        This programme brings together the strengths of MET Institute of Mass Media and ABC Academy of Beauty, Powered
+        This programme brings together the strengths of MET Institute of Mass Media and ABC Academy of Beauty with Creativity, Powered
         by Kryolan.
       </p>
 
@@ -412,7 +412,7 @@
                 <img src="img/Kryolan-Logo.jpg" alt="Kryolan Logo">
               </div>
               <div>
-                <h4 style="font-family: var(--font-heading); font-size: 1.4rem; color: #050505;">ABC Academy of Beauty
+                <h4 style="font-family: var(--font-heading); font-size: 1.4rem; color: #050505;">ABC Academy of Beauty with Creativity
                 </h4>
                 <span style="color: var(--gold-kryolan); font-weight: 700; font-size: 0.85rem;">Powered by
                   Kryolan</span>
@@ -467,7 +467,7 @@
             <div class="banner-subhead"><i class="fa-solid fa-film"></i> INDUSTRY-ORIENTED ACADEMIC PROGRAMME</div>
             <h2 class="banner-heading">Transforming Creative Passion into High-Demand SFX Careers</h2>
             <p class="banner-text">
-              Collaborating MET Institute’s academic media excellence with ABC Academy of Beauty and Kryolan’s global
+              Collaborating MET Institute’s academic media excellence with ABC Academy of Beauty with Creativity and Kryolan’s global
               professional makeup heritage.
             </p>
           </div>
@@ -534,7 +534,7 @@
               <img src="img/vicky.jpeg" alt="Vicky Panchal SFX Creation">
             </div>
             <h4 class="faculty-name-title">Vicky Panchal</h4>
-            <div class="faculty-role-tag">Head of Department – ABC Academy of Beauty, Powered by Kryolan</div>
+            <div class="faculty-role-tag">Head of Department – ABC Academy of Beauty with Creativity, Powered by Kryolan</div>
             <span class="faculty-credential-badge">Award-Winning Makeup Educator & SFX Artist | CIDESCO Certified</span>
             <p class="faculty-bio-text">
               Vicky is a renowned name when it comes to character transformation with make-up and requirement as per the
@@ -720,7 +720,7 @@
       <span class="section-tag">Essential Details</span>
       <h2 class="section-title">COURSE DETAILS</h2>
       <h3 style="font-size: 1.35rem; color: var(--gold-kryolan); margin-bottom: 2rem; font-weight: 800;">
-        Diploma in SFX and Prosthetics Make-up
+        Certificate in SFX and Prosthetics Make-up
       </h3>
 
       <div
@@ -733,7 +733,7 @@
           </div>
           <div class="syllabus-card"><i class="fa-solid fa-handshake" style="color: var(--gold-kryolan);"></i>
             <div><strong style="display:block; font-size:0.8rem; color:var(--text-muted);">In Collaboration
-                With</strong> MET × ABC Academy of Beauty, Powered by Kryolan</div>
+                With</strong> MET × ABC Academy of Beauty with Creativity, Powered by Kryolan</div>
           </div>
           <div class="syllabus-card"><i class="fa-regular fa-clock" style="color: var(--gold-kryolan);"></i>
             <div><strong style="display:block; font-size:0.8rem; color:var(--text-muted);">Duration</strong> 320 Hours /
@@ -798,7 +798,7 @@
               <td>Sculpting + moulding + prosthetics + application</td>
             </tr>
             <tr>
-              <td>Classroom learning</td>
+              <td>Industry- oriented</td>
               <td>Industry-orientated learning</td>
             </tr>
             <tr>
@@ -832,10 +832,10 @@
         </p>
 
         <div style="font-weight: 800; color: #0a0a0a; font-size: 1.15rem; margin-bottom: 0.35rem;">
-          MET × ABC Academy of Beauty, Powered by Kryolan
+          MET × ABC Academy of Beauty with Creativity, Powered by Kryolan
         </div>
         <div style="color: var(--primary-red); font-weight: 800; margin-bottom: 0.35rem;">
-          Certificate Course in SFX & PROSTHETICS | Mumbai
+          Certificate Course in SFX & Prosthetics | Mumbai
         </div>
 
         <div style="color: var(--gold-kryolan); font-weight: 800; font-size: 1.25rem !important;"> Limited Seats |
@@ -861,7 +861,7 @@
       <div class="faq-grid-wrapper">
         <details class="faq-card-item">
           <summary class="faq-card-summary">
-            1. What is the Diploma in SFX & Prosthetics Make-up?
+            1. What is the Certificate in SFX & Prosthetics Make-up?
             <i class="fa-solid fa-chevron-down"></i>
           </summary>
           <div class="faq-card-answer">
@@ -883,7 +883,7 @@
 
         <details class="faq-card-item">
           <summary class="faq-card-summary">
-            3. Who should pursue a Diploma in SFX & Prosthetic Makeup?
+            3. Who should pursue a Certificate in SFX & Prosthetic Makeup?
             <i class="fa-solid fa-chevron-down"></i>
           </summary>
           <div class="faq-card-answer">
@@ -919,7 +919,7 @@
 
         <details class="faq-card-item">
           <summary class="faq-card-summary">
-            6. How can MET IMM, ABC Academy of Beauty and Kryolan help me build a career in SFX & Prosthetic Makeup?
+            6. How can MET IMM, ABC Academy of Beauty with Creativity and Kryolan help me build a career in SFX & Prosthetic Makeup?
             <i class="fa-solid fa-chevron-down"></i>
           </summary>
           <div class="faq-card-answer">
@@ -1250,10 +1250,10 @@
         "Don't just apply makeup. Create characters. Create stories. Create effects."
       </div>
       <div style="text-align: center; color: var(--text-on-dark); font-size: 1rem; margin-bottom: 2rem;">
-        MET Institute of Mass Media × ABC Academy of Beauty, Powered by Kryolan
+        MET Institute of Mass Media × ABC Academy of Beauty with Creativity, Powered by Kryolan
       </div>
       <div class="footer-bottom">
-        &copy; 2026 Diploma in SFX & Prosthetic Makeup. All rights reserved. | Mumbai Educational Trust, Mumbai
+        &copy; 2026 Certificate in SFX & Prosthetic Makeup. All rights reserved. | Mumbai Educational Trust, Mumbai
       </div>
     </div>
   </footer>
@@ -1267,7 +1267,7 @@
   <!-- ================= STICKY MOBILE CTA BAR ================= -->
   <div class="mobile-sticky-bar">
     <div class="mobile-bar-info">
-      MET × ABC Academy of Beauty Powered by Kryolan
+      MET × ABC Academy of Beauty with Creativity Powered by Kryolan
       <span> MET Mumbai</span>
     </div>
     <a href="#hero-form" class="btn btn-primary" style="padding: 0.6rem 1.25rem; font-size: 0.85rem;">

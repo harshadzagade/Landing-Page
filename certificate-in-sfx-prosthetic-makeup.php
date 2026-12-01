@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- Primary SEO -->
-  <title>Diploma in SFX & Prosthetic Makeup | Prosthetic Courses in Mumbai</title>
+  <title>Certificate in SFX & Prosthetic Makeup | Prosthetic Courses in Mumbai</title>
 
   <meta name="description"
     content="Learn SFX & prosthetic makeup for film, OTT & theatre at MET, Mumbai x ABC Academy powered by Kryolan. Hands-on 4-month diploma, no experience required. Enroll now!">
@@ -102,7 +102,7 @@
     <div class="container intro-hero-inner">
       <div class="intro-hero-copy">
         <span class="intro-hero-kicker">Admissions Open</span>
-        <h1>Diploma in SFX &<br>Prosthetic Makeup</h1>
+        <h1>Certificate in SFX &<br>Prosthetic Makeup</h1>
         <p>Learn practical SFX, prosthetics and character transformation techniques for film, OTT, theatre and creative productions.</p>
         <div class="intro-hero-actions" id="">
           <a href="#hero-form" class="btn btn-primary">
