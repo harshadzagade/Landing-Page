@@ -104,7 +104,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 </p>
                                 <p>
                                     Marketing, Finance, HR, System and Operations. <b>Add on specialisation in
-                                    FinTech | MarTech | Media & Entertainment | Business Analytics | Start-Ups & New Enterprise Management.</b>
+                                    FinTech | MarTech | HRTech | Media & Entertainment | Business Analytics | Start-Ups & New Enterprise Management.</b>
                                 </p>
                             </div>
                         </div>

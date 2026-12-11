@@ -49,7 +49,7 @@
                         fact that a few thousand MET PGDM alumni are successfully employed at senior levels in leading
                         corporate organisations, making their presence felt and many are successful entrepreneurs too.
                         In addition to the regular specialisations in Finance, Marketing, Human Resources, IT and
-                        Operations, MET PGDM offers New Age Add-on specialization in FinTech, MarTech, Media &
+                        Operations, MET PGDM offers New Age Add-on specialization in FinTech, MarTech, HRTech, Media &
                         Entertainment, Business Analytics, Startups & New Enterprise Management.</p>
                 </div>
                 <div class="sec_title pt-3">
@@ -110,6 +110,10 @@
                             <div class="pgdm-checksign">
                                 <img class="check-sign" src="assets/images/icons/checksign.svg" alt="">
                                 <p class="check-text">MarTech</p>
+                            </div>
+                            <div class="pgdm-checksign">
+                                <img class="check-sign" src="assets/images/icons/checksign.svg" alt="">
+                                <p class="check-text">HRTech</p>
                             </div>
                             <div class="pgdm-checksign">
                                 <img class="check-sign" src="assets/images/icons/checksign.svg" alt="">
@@ -311,7 +315,7 @@
                                     <li>Learn and Apply pedagogy</li>
                                     <li>Robust and concurrent syllabus</li>
                                     <li>Evaluated Independent Study Courses</li>
-                                    <li>New Age Add on Specialisations: FinTech, MarTech</li>
+                                    <li>New Age Add on Specialisations: FinTech, MarTech, HRTech</li>
                                     <li>20 LPA highest CTC</li>
                                     <li>Experiential Learning</li>
                                     <li>Latest management techniques</li>
@@ -1879,7 +1883,7 @@
                                     for
                                     success in the field.<br><br>
                                     To address these changes, MET PGDM has launched new specializations such as FinTech,
-                                    MarTech, New Enterprise Development, New Enterprise Management, Business Analytics,
+                                    MarTech, HRTech, New Enterprise Development, New Enterprise Management, Business Analytics,
                                     and
                                     more. These programs are designed to seamlessly integrate with traditional
                                     specializations,
@@ -2068,7 +2072,7 @@
                                     enhance specialized skills and practical knowledge.</p>
                                 <strong>Trimester V:</strong>
                                 <p>Includes common courses like Project Management and Indian Business Ethics, alongside
-                                    specialized subjects in <strong>FinTech, MarTech, Start-up Management, Media &
+                                    specialized subjects in <strong>FinTech, MarTech, HRTech, Start-up Management, Media &
                                         Entertainment, and Business Analytics.</strong></p>
                                 <strong>Trimester VI:</strong>
                                 <p>Focuses on advanced applications with courses like Management Control Systems,

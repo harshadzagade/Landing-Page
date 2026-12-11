@@ -110,7 +110,7 @@ $url = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? "https" : "http
                                 </p>
                                 <p>
                                     Marketing, Finance, HR, System and Operations. <b>Add on specialisation in
-                                    FinTech | MarTech | Media & Entertainment | Business Analytics | Start-Ups & New Enterprise Management.</b>
+                                    FinTech | MarTech | HRTech | Media & Entertainment | Business Analytics | Start-Ups & New Enterprise Management.</b>
                                 </p>
                             </div>
                         </div>
