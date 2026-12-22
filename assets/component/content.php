@@ -311,12 +311,9 @@
                                 <hr />
                                 <ul>
                                     <li>In Academic Partnership with KPMG</li>
-                                    <li>Trimester based programme</li>
                                     <li>Learn and Apply pedagogy</li>
-                                    <li>Robust and concurrent syllabus</li>
                                     <li>Evaluated Independent Study Courses</li>
                                     <li>New Age Add on Specialisations: FinTech, MarTech, HRTech</li>
-                                    <li>20 LPA highest CTC</li>
                                     <li>Experiential Learning</li>
                                     <li>Latest management techniques</li>
                                     <li>Industry Faculty & Mentors</li>
@@ -362,6 +359,7 @@
                                     <li>Written Exam Score (MH-CET, CMAT, XAT, CAT, ATMA, GMAT, MAT) + Academics
                                         Performance + Group Discussion (Or Essay) and Personal Interview + Other
                                         Parameters.</li>
+                                    <li>Selection Procedure as Mandated by the Government of Maharashtra, DTE and/or AICTE</li>
                                 </ul>
                             </div>
                         </div>
